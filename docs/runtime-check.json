@@ -1,0 +1,327 @@
+{
+  "startedAt": "2026-12-12T23:40:40.586Z",
+  "completedAt": "2026-12-12T23:40:46.101Z",
+  "receipts": [
+    {
+      "name": "Meme basket",
+      "address": "87rsJKVWQ89YAG5BKuvA5AGgCjV7gZXrS2PHVFFRbNRf",
+      "kind": "wallet",
+      "source": "VERIFIED_SNAPSHOT",
+      "asOf": "2026-12-12T23:25:29.744Z",
+      "partial": false,
+      "positions": 5,
+      "paperUsd": 8971.419077754099,
+      "cashUsd": 7868.927132726751,
+      "gapUsd": 1102.4919450273483,
+      "notes": [],
+      "inventorySources": {
+        "balance": {
+          "source": "VERIFIED_SNAPSHOT",
+          "at": "2026-12-12T23:25:29.744Z",
+          "slot": 480789004,
+          "provider": "Solana public RPC"
+        },
+        "spl": {
+          "source": "VERIFIED_SNAPSHOT",
+          "at": "2026-12-12T23:25:29.879Z",
+          "slot": 480789005,
+          "provider": "Solana public RPC"
+        },
+        "token2022": {
+          "source": "VERIFIED_SNAPSHOT",
+          "at": "2026-12-12T23:25:30.433Z",
+          "slot": 480789008,
+          "provider": "Solana public RPC"
+        }
+      },
+      "marketSources": [
+        "VERIFIED_SNAPSHOT"
+      ],
+      "inputCounts": {
+        "price": {
+          "VERIFIED_SNAPSHOT": 5
+        },
+        "pools": {
+          "VERIFIED_SNAPSHOT": 5
+        },
+        "bridge": {
+          "VERIFIED_SNAPSHOT": 1
+        }
+      },
+      "marketCounts": {
+        "VERIFIED_SNAPSHOT": 5
+      },
+      "chainSources": [
+        "VERIFIED_SNAPSHOT"
+      ]
+    },
+    {
+      "name": "Pocket portfolio",
+      "address": "3P2ygJALjHqYSoUqsc67sFmWz7NsDH9gb8gW4w6tvAPW",
+      "kind": "wallet",
+      "source": "VERIFIED_SNAPSHOT",
+      "asOf": "2026-12-12T23:25:28.598Z",
+      "partial": false,
+      "positions": 4,
+      "paperUsd": 1561.9351774322915,
+      "cashUsd": 1499.0345507301824,
+      "gapUsd": 62.90062670210909,
+      "notes": [],
+      "inventorySources": {
+        "balance": {
+          "source": "VERIFIED_SNAPSHOT",
+          "at": "2026-12-12T23:25:28.598Z",
+          "slot": 480788999,
+          "provider": "Solana public RPC"
+        },
+        "spl": {
+          "source": "VERIFIED_SNAPSHOT",
+          "at": "2026-12-12T23:25:28.730Z",
+          "slot": 480789000,
+          "provider": "Solana public RPC"
+        },
+        "token2022": {
+          "source": "VERIFIED_SNAPSHOT",
+          "at": "2026-12-12T23:25:29.269Z",
+          "slot": 480789002,
+          "provider": "Solana public RPC"
+        }
+      },
+      "marketSources": [
+        "VERIFIED_SNAPSHOT"
+      ],
+      "inputCounts": {
+        "price": {
+          "VERIFIED_SNAPSHOT": 4
+        },
+        "pools": {
+          "VERIFIED_SNAPSHOT": 4
+        },
+        "bridge": {
+          "VERIFIED_SNAPSHOT": 3
+        }
+      },
+      "marketCounts": {
+        "VERIFIED_SNAPSHOT": 4
+      },
+      "chainSources": [
+        "VERIFIED_SNAPSHOT"
+      ]
+    },
+    {
+      "name": "Small pools",
+      "address": "3LstcYX4hrUYAW7S5zDkoKTHPqVRp3YbpJ8QRi5i784H",
+      "kind": "wallet",
+      "source": "VERIFIED_SNAPSHOT",
+      "asOf": "2026-12-12T23:25:30.897Z",
+      "partial": false,
+      "positions": 4,
+      "paperUsd": 147.59673440256418,
+      "cashUsd": 142.25912417344657,
+      "gapUsd": 5.337610229117615,
+      "notes": [],
+      "inventorySources": {
+        "balance": {
+          "source": "VERIFIED_SNAPSHOT",
+          "at": "2026-12-12T23:25:30.897Z",
+          "slot": 480789010,
+          "provider": "Solana public RPC"
+        },
+        "spl": {
+          "source": "VERIFIED_SNAPSHOT",
+          "at": "2026-12-12T23:25:31.028Z",
+          "slot": 480789010,
+          "provider": "Solana public RPC"
+        },
+        "token2022": {
+          "source": "VERIFIED_SNAPSHOT",
+          "at": "2026-12-12T23:25:31.565Z",
+          "slot": 480789013,
+          "provider": "Solana public RPC"
+        }
+      },
+      "marketSources": [
+        "VERIFIED_SNAPSHOT"
+      ],
+      "inputCounts": {
+        "price": {
+          "VERIFIED_SNAPSHOT": 4
+        },
+        "pools": {
+          "VERIFIED_SNAPSHOT": 4
+        },
+        "bridge": {
+          "VERIFIED_SNAPSHOT": 1
+        }
+      },
+      "marketCounts": {
+        "VERIFIED_SNAPSHOT": 4
+      },
+      "chainSources": [
+        "VERIFIED_SNAPSHOT"
+      ]
+    }
+  ],
+  "snapshotMint": {
+    "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+    "freezeAuthority": "active",
+    "mintAuthority": "active",
+    "route": "DIRECT_USDC"
+  },
+  "actions": {
+    "version": "2.4",
+    "chain": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+    "get": "action",
+    "post": "external-link",
+    "openedPath": "/label/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+    "pageStatus": 200
+  },
+  "liveWallet": {
+    "address": "87rsJKVWQ89YAG5BKuvA5AGgCjV7gZXrS2PHVFFRbNRf",
+    "kind": "wallet",
+    "source": "MIXED",
+    "asOf": "2026-12-12T23:25:34.774Z",
+    "partial": false,
+    "positions": 5,
+    "paperUsd": 8768.378876583412,
+    "cashUsd": 7706.635550435096,
+    "gapUsd": 1061.7433261483166,
+    "notes": [
+      "Solana public RPC returned HTTP 403. Trying the Quicknode public demo.",
+      "CoinGecko pools read failed (HTTP 429).",
+      "Live readings and verified snapshots have different observation times."
+    ],
+    "inventorySources": {
+      "balance": {
+        "source": "LIVE",
+        "at": "2026-12-12T23:40:42.150Z",
+        "slot": 480793258,
+        "provider": "Quicknode public demo"
+      },
+      "spl": {
+        "source": "LIVE",
+        "at": "2026-12-12T23:40:42.246Z",
+        "slot": 480793258,
+        "provider": "Quicknode public demo"
+      },
+      "token2022": {
+        "source": "LIVE",
+        "at": "2026-12-12T23:40:42.352Z",
+        "slot": 480793259,
+        "provider": "Quicknode public demo"
+      }
+    },
+    "marketSources": [
+      "LIVE",
+      "MIXED"
+    ],
+    "inputCounts": {
+      "price": {
+        "LIVE": 5
+      },
+      "pools": {
+        "LIVE": 4,
+        "VERIFIED_SNAPSHOT": 1
+      },
+      "bridge": {
+        "LIVE": 1
+      }
+    },
+    "marketCounts": {
+      "LIVE": 4,
+      "MIXED": 1
+    },
+    "chainSources": [
+      "LIVE"
+    ]
+  },
+  "uncapturedLiveMint": {
+    "address": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+    "kind": "mint",
+    "source": "LIVE",
+    "asOf": "2026-12-12T23:40:44.735Z",
+    "partial": true,
+    "positions": 1,
+    "paperUsd": null,
+    "cashUsd": null,
+    "gapUsd": null,
+    "notes": [
+      "Solana public RPC returned HTTP 403. Trying the Quicknode public demo.",
+      "CoinGecko token price read failed (HTTP 429).",
+      "CoinGecko pools read failed (HTTP 429).",
+      "Unavailable prices or estimates are excluded from the affected totals."
+    ],
+    "marketSources": [
+      "UNAVAILABLE"
+    ],
+    "inputCounts": {
+      "price": {
+        "UNAVAILABLE": 1
+      },
+      "pools": {
+        "UNAVAILABLE": 1
+      }
+    },
+    "marketCounts": {
+      "UNAVAILABLE": 1
+    },
+    "chainSources": [
+      "LIVE"
+    ]
+  },
+  "uncapturedLiveWallet": {
+    "address": "51Gn3jVNu5Hwfk95CwefWAiZUAtwSjXkqsFGh2agfNLS",
+    "kind": "wallet",
+    "source": "LIVE",
+    "asOf": "2026-12-12T23:40:45.752Z",
+    "partial": true,
+    "positions": 11,
+    "paperUsd": null,
+    "cashUsd": null,
+    "gapUsd": null,
+    "notes": [
+      "Solana public RPC returned HTTP 403. Trying the Quicknode public demo.",
+      "CoinGecko token price read failed (HTTP 429).",
+      "CoinGecko pools read failed (HTTP 429).",
+      "Unavailable prices or estimates are excluded from the affected totals."
+    ],
+    "inventorySources": {
+      "balance": {
+        "source": "LIVE",
+        "at": "2026-12-12T23:40:45.819Z",
+        "slot": 480793276,
+        "provider": "Quicknode public demo"
+      },
+      "spl": {
+        "source": "LIVE",
+        "at": "2026-12-12T23:40:45.900Z",
+        "slot": 480793276,
+        "provider": "Quicknode public demo"
+      },
+      "token2022": {
+        "source": "LIVE",
+        "at": "2026-12-12T23:40:45.911Z",
+        "slot": 480793276,
+        "provider": "Quicknode public demo"
+      }
+    },
+    "marketSources": [
+      "UNAVAILABLE"
+    ],
+    "inputCounts": {
+      "price": {
+        "UNAVAILABLE": 11
+      },
+      "pools": {
+        "UNAVAILABLE": 11
+      }
+    },
+    "marketCounts": {
+      "UNAVAILABLE": 11
+    },
+    "chainSources": [
+      "LIVE"
+    ]
+  },
+  "attribution": "Powered by CoinGecko"
+}

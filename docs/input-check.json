@@ -1,0 +1,53 @@
+{
+  "verifiedAt": "2026-12-12T23:42:00.400Z",
+  "errors": [],
+  "result": [
+    {
+      "address": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+      "view": "nutrition",
+      "source": "LIVE",
+      "partial": false,
+      "holdingsOrLabels": 1,
+      "firstMarketInputs": {
+        "price": {
+          "source": "LIVE",
+          "at": "2026-12-12T23:41:58.387Z"
+        },
+        "pools": {
+          "source": "LIVE",
+          "at": "2026-12-12T23:41:58.639Z"
+        }
+      },
+      "notes": [
+        "Solana public RPC returned HTTP 403. Trying the Quicknode public demo."
+      ]
+    },
+    {
+      "address": "51Gn3jVNu5Hwfk95CwefWAiZUAtwSjXkqsFGh2agfNLS",
+      "view": "receipt",
+      "source": "LIVE",
+      "partial": true,
+      "holdingsOrLabels": 11,
+      "firstMarketInputs": {
+        "price": {
+          "source": "LIVE",
+          "at": "2026-12-12T23:41:59.997Z"
+        },
+        "pools": {
+          "source": "LIVE",
+          "at": "2026-12-12T23:42:00.323Z"
+        },
+        "bridge": {
+          "source": "LIVE",
+          "at": "2026-12-12T23:42:00.040Z"
+        }
+      },
+      "notes": [
+        "Solana public RPC returned HTTP 403. Trying the Quicknode public demo.",
+        "CoinGecko pools read failed (HTTP 429).",
+        "Unavailable prices or estimates are excluded from the affected totals."
+      ]
+    }
+  ],
+  "attribution": "Powered by CoinGecko"
+}

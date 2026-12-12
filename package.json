@@ -1,0 +1,20 @@
+{
+  "name": "walletreceipt-consumer",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A read-only Solana wallet receipt and token nutrition label.",
+  "license": "MIT",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "dev": "wrangler dev --local --ip 127.0.0.1 --port 8794",
+    "test": "node --test",
+    "capture": "node scripts/capture.mjs",
+    "verify:snapshot": "node scripts/verify-snapshot.mjs",
+    "deploy:check": "wrangler deploy --dry-run --outdir .local/deploy"
+  },
+  "devDependencies": {
+    "playwright": "1.66.0",
+    "wrangler": "4.173.1"
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "screens": [
+    {
+      "file": "docs/screenshots/receipt-desktop.png",
+      "viewport": [
+        1440,
+        900
+      ],
+      "images": 1
+    },
+    {
+      "file": "docs/screenshots/nutrition-desktop.png",
+      "viewport": [
+        1440,
+        900
+      ],
+      "images": 1
+    },
+    {
+      "file": "docs/screenshots/share-preview.png",
+      "viewport": [
+        1440,
+        900
+      ],
+      "images": 1
+    },
+    {
+      "file": "docs/screenshots/receipt-mobile.png",
+      "viewport": [
+        390,
+        844
+      ],
+      "images": 1
+    }
+  ],
+  "examples": [
+    {
+      "name": "Meme basket",
+      "address": "87rsJKVWQ89YAG5BKuvA5AGgCjV7gZXrS2PHVFFRbNRf",
+      "source": "VERIFIED_SNAPSHOT"
+    },
+    {
+      "name": "Pocket portfolio",
+      "address": "3P2ygJALjHqYSoUqsc67sFmWz7NsDH9gb8gW4w6tvAPW",
+      "source": "VERIFIED_SNAPSHOT"
+    },
+    {
+      "name": "Small pools",
+      "address": "3LstcYX4hrUYAW7S5zDkoKTHPqVRp3YbpJ8QRi5i784H",
+      "source": "VERIFIED_SNAPSHOT"
+    }
+  ],
+  "downloads": {
+    "receipt": {
+      "width": 1080,
+      "height": 1350,
+      "bytes": 218617
+    },
+    "nutrition": {
+      "width": 1080,
+      "height": 1350,
+      "bytes": 199367
+    }
+  },
+  "consoleErrors": [],
+  "pageErrors": [],
+  "brokenImages": [],
+  "browserVersion": "159.0.4402.55",
+  "initialReceipt": {
+    "desktop": {
+      "elapsedMs": 1669,
+      "cashVisible": true,
+      "gapVisible": true,
+      "atPageTop": true
+    },
+    "mobile": {
+      "elapsedMs": 952,
+      "cashVisible": true,
+      "gapVisible": true,
+      "atPageTop": true
+    }
+  },
+  "directMint": "51CwVNVfy8Hgoq4MgcDYq84PuBKwpoefP71YBgSvcMtP",
+  "invalidAddress": "inline validation",
+  "walletChooser": "opened and dismissed in a clean browser profile",
+  "verifiedUtc": "2026-12-12T23:45:38.155Z"
+}

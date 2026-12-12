@@ -1,0 +1,12 @@
+node_modules/
+.wrangler/
+.env
+.env.*
+!.env.example
+.dev.vars
+.dev.vars.*
+.local/
+playwright-report/
+test-results/
+*.log
+__pycache__/

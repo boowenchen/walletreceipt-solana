@@ -1,0 +1,48 @@
+{
+  "verifiedUtc": "2026-12-12T23:38:42+00:00",
+  "file": "docs/demo.mp4",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "durationSeconds": 87.333333,
+  "video": "h264",
+  "frameRate": 24,
+  "audio": "aac",
+  "narration": "Microsoft Edge TTS en-US-AriaNeural",
+  "meanVolumeDb": -18.3,
+  "captionTrack": "eng / mov_text",
+  "burnedInCaptions": true,
+  "sourceBrowserFrames": 378,
+  "fullDecode": "ok",
+  "scenes": [
+    {
+      "startSeconds": 0.0,
+      "title": "At the checkout"
+    },
+    {
+      "startSeconds": 10.917,
+      "title": "The receipt"
+    },
+    {
+      "startSeconds": 27.667,
+      "title": "The source stamp"
+    },
+    {
+      "startSeconds": 40.625,
+      "title": "Read the label"
+    },
+    {
+      "startSeconds": 51.625,
+      "title": "Issuer powers"
+    },
+    {
+      "startSeconds": 62.875,
+      "title": "Try a sale size"
+    },
+    {
+      "startSeconds": 77.542,
+      "title": "Take it with you"
+    }
+  ]
+}

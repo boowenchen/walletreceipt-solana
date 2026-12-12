@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f7f4ee">
+  <meta name="description" content="Scan a public Solana wallet to compare its paper value with estimated cash-out in USDC. Inspect each token and print a receipt.">
+  <link rel="icon" href="/brand-icon.png" type="image/png">
+  <link rel="preload" as="font" href="/fonts/bricolage.woff2" type="font/woff2" crossorigin>
+  <link rel="preload" as="font" href="/fonts/instrument-italic.woff2" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/styles.css">
+  <title>WalletReceipt — Solana wallet scanner</title>
+</head>
+<body>
+  <a class="skip" href="#scan-address">Skip to scanner</a>
+  <header class="masthead">
+    <div class="masthead-inner frame">
+      <a class="wordmark" href="/" aria-label="WalletReceipt home"><img src="/brand-icon.png" width="38" height="38" alt=""><span>Wallet<span>Receipt</span></span></a>
+      <nav class="top-nav" aria-label="Main navigation">
+        <a class="nav-selected" href="#scan-address">Scanner</a>
+        <button type="button" data-act="method">How it works</button>
+      </nav>
+      <div class="network"><span class="light"></span> Solana Mainnet</div>
+      <button class="connect dark" data-testid="connect" data-act="connect"><span data-icon="wallet"></span><span id="wallet-name">Connect wallet</span></button>
+    </div>
+  </header>
+
+  <main class="frame console-layout">
+    <section class="scanner" aria-labelledby="hero-title">
+      <div class="intro">
+        <div class="kicker"><span class="registration" aria-hidden="true">⌖</span> Solana wallet scanner</div>
+        <h1 id="hero-title">What can you <br><em>cash out?</em></h1>
+        <p class="lead">Turn a Solana wallet into a receipt. See how much its tokens could sell for in USDC.</p>
+      </div>
+      <form id="address-form" class="entry" novalidate>
+        <label for="scan-address">Wallet address or token mint</label>
+        <div class="input-tray">
+          <span data-icon="scan" class="input-mark"></span>
+          <input id="scan-address" type="text" placeholder="Paste a Solana address" spellcheck="false" autocapitalize="none" autocomplete="off" maxlength="100" aria-describedby="form-message">
+          <button class="scan-button" type="submit">Scan <span data-icon="arrow"></span></button>
+        </div>
+        <div class="form-foot"><span data-icon="lock"></span> Read-only <b aria-hidden="true">·</b> No signature required</div>
+        <p id="form-message" role="status" hidden></p>
+      </form>
+      <section class="examples" aria-labelledby="samples-title">
+        <div class="list-heading"><h2 id="samples-title">Try a public wallet</h2><i aria-hidden="true"></i></div>
+        <div id="examples"></div>
+      </section>
+      <div class="scanner-foot"><span class="print-bars" aria-hidden="true"></span><span>Market data</span><a href="https://www.coingecko.com/" target="_blank" rel="noreferrer">Powered by CoinGecko <span data-icon="external"></span></a></div>
+    </section>
+
+    <section id="desk" class="desk" aria-label="Scan result" tabindex="-1">
+      <div class="desk-tools">
+        <div class="views" role="group" aria-label="Result view">
+          <button data-act="receipt" data-testid="receipt-tab" aria-pressed="true"><span data-icon="receipt"></span> Receipt</button>
+          <button data-act="nutrition" data-testid="nutrition-tab" aria-pressed="false"><span data-icon="label"></span> Token label</button>
+        </div>
+        <div class="exports">
+          <button class="preview-button" data-act="preview" data-testid="share" aria-label="Preview share image" title="Preview share image" disabled><span data-icon="eye"></span></button>
+          <button class="save-button" data-act="download" data-testid="png" disabled><span data-icon="download"></span><span>Save PNG</span></button>
+        </div>
+      </div>
+      <div class="stage">
+        <i class="crop a" aria-hidden="true"></i><i class="crop b" aria-hidden="true"></i><i class="crop c" aria-hidden="true"></i><i class="crop d" aria-hidden="true"></i>
+        <div class="printer" aria-hidden="true"><i></i><span></span><i></i></div>
+        <div id="output" aria-live="polite" aria-busy="true"><div class="empty-paper">Opening receipt…</div></div>
+      </div>
+      <div id="desk-foot" class="desk-foot" hidden></div>
+    </section>
+  </main>
+
+  <footer class="footer frame"><a class="footer-brand" href="/">WalletReceipt</a><span>Solana mainnet <i>/</i> Values in USD</span><button type="button" data-act="method">How estimates work <span data-icon="external"></span></button></footer>
+  <dialog id="dialog" aria-labelledby="dialog-title"></dialog>
+  <div id="toast" role="status" hidden></div>
+  <noscript><p>This scanner needs JavaScript to read public addresses and draw receipts.</p></noscript>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

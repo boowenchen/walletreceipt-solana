@@ -1,0 +1,23 @@
+[
+  {
+    "address": "87rsJKVWQ89YAG5BKuvA5AGgCjV7gZXrS2PHVFFRbNRf",
+    "kind": "wallet",
+    "name": "Meme basket",
+    "description": "Compare several meme-token positions",
+    "trade": "3vRrZSMsZGjtutpuQEB1HjEqtEeekg1MQkpirBGFsXyE6GyVXuG74WCe3BmtxkvzFKsrw6pbN3woGNLceC1MGQz4"
+  },
+  {
+    "address": "3P2ygJALjHqYSoUqsc67sFmWz7NsDH9gb8gW4w6tvAPW",
+    "kind": "wallet",
+    "name": "Pocket portfolio",
+    "description": "SOL and a few long-tail tokens",
+    "trade": "55ZPKt8fM2tSN9ATmDQyum7PvfZQh5vF9vCtZQExpRqheeoNPAL9xUW8Q7hPAzzALoo3fnFyj8kmKkPRYoM9VAQh"
+  },
+  {
+    "address": "3LstcYX4hrUYAW7S5zDkoKTHPqVRp3YbpJ8QRi5i784H",
+    "kind": "wallet",
+    "name": "Small pools",
+    "description": "See what sale size does to a quote",
+    "trade": "5G9qN5CwhiP1FDqMKtjQVhEgCjBNByK675EjrSxjiNWWxLf9oi1WcMWHcaCy48CWapNpn18Dbi7YjFncemHt1RcA"
+  }
+]
